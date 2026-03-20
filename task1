@@ -1,0 +1,15 @@
+import matplotlib.pyplot as plt
+
+# Sample age data
+ages = [5, 12, 17, 18, 24, 32, 45, 50, 60, 65, 70, 22, 27, 35, 40, 55]
+
+# Create histogram
+plt.hist(ages, bins=5, edgecolor='black')
+
+# Labels and title
+plt.title("Age Distribution")
+plt.xlabel("Age")
+plt.ylabel("Number of People")
+
+# Show plot
+plt.show()
